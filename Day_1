@@ -1,0 +1,8 @@
+class Student:
+    def display(self):
+        print("Name: Vivek Shrivastav")
+        print("Course: BCA")
+        print("Age: 19")
+
+s1 = Student()
+s1.display()
